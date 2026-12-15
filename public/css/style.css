@@ -1,8 +1,9 @@
+
 /* Az egész oldal */
 body {
     font-family: "Segoe UI", sans-serif;
-    background-color: #f3f6f4;
-    color: #2d3a32;
+    background-color: #fff0f5;
+    color: #59434d;
     max-width: 700px;
     margin: 30px auto;
     padding: 0 15px;
@@ -10,21 +11,31 @@ body {
 
 /* A fehér doboz */
 main {
-    background-color: white;
+    background-color: #ffffff;
     padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 16px;
+    box-shadow: 0 3px 15px rgba(214, 143, 169, 0.15);
 }
 
-h1 { text-align: center; }
-h2, h3 { color: #2f7d4f; }
+h1 {
+    text-align: center;
+    color: #c76b91;
+}
 
+h2, h3 {
+    color: #d4779d;
+}
+
+/* Linkek */
 a {
-    color: #2f7d4f;
+    color: #c76b91;
     text-decoration: none;
 }
 
-a:hover { text-decoration: underline; }
+a:hover {
+    color: #a94e76;
+    text-decoration: underline;
+}
 
 /* Kereső */
 form {
@@ -34,21 +45,32 @@ form {
 
 input {
     flex: 1;
-    padding: 10px;
-    border: 1px solid #c5d3ca;
-    border-radius: 8px;
+    padding: 11px;
+    border: 1px solid #edc5d5;
+    border-radius: 9px;
+    background-color: #fffafd;
+    color: #59434d;
+    outline: none;
+}
+
+input:focus {
+    border-color: #d4779d;
+    box-shadow: 0 0 5px rgba(212, 119, 157, 0.2);
 }
 
 button {
     padding: 10px 20px;
-    background-color: #2f7d4f;
+    background-color: #d4779d;
     color: white;
     border: none;
-    border-radius: 8px;
+    border-radius: 9px;
     cursor: pointer;
+    transition: background-color 0.2s;
 }
 
-button:hover { background-color: #24623e; }
+button:hover {
+    background-color: #bd5d85;
+}
 
 /* Listák */
 ul {
@@ -58,7 +80,7 @@ ul {
 
 li {
     padding: 10px;
-    border-bottom: 1px solid #e3ebe6;
+    border-bottom: 1px solid #f5e1e9;
 }
 
 /* Táblázat */
@@ -68,11 +90,16 @@ table {
 }
 
 th, td {
-    padding: 8px;
-    border-bottom: 1px solid #e3ebe6;
+    padding: 10px;
+    border-bottom: 1px solid #f5e1e9;
     text-align: left;
 }
 
-th { background-color: #e5f1ea; }
+th {
+    background-color: #fce4ed;
+    color: #a94e76;
+}
 
-.error { color: #b3261e; }
+.error {
+    color: #c0395a;
+}
